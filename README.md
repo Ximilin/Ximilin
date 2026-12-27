@@ -59,15 +59,7 @@ Interested in backend engineering, distributed systems, API design, database arc
 
 ### DevOps & Infrastructure
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square\&logo=docker\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white](https://img.shields.io/badge/Nginx-009639?style=flat-square\&logo=nginx\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white](https://img.shields.io/badge/Jenkins-D24939?style=flat-square\&logo=jenkins\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-](https://img.shields.io/badge/Git-) F05032?style=flat-square&logo=git&logoColor=white" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square\&logo=githubactions\&logoColor=white)" />
-\</p>
+\<p>   \<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square\&logo=docker\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white](https://img.shields.io/badge/Nginx-009639?style=flat-square\&logo=nginx\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white](https://img.shields.io/badge/Jenkins-D24939?style=flat-square\&logo=jenkins\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Git-](https://img.shields.io/badge/Git-) F05032?style=flat-square&logo=git&logoColor=white" />   \<img src="[https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square\&logo=githubactions\&logoColor=white)" /> \</p>
 
 ### Development Tools
 
